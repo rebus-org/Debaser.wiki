@@ -10,9 +10,9 @@ Many-thousands-of-rows-per-second-fast.
 
 Fast enough that it can outrun your typical handwritten INSERT/UPDATE scattergun.
 
-Non-trivial types with fairly wide tables have experience speeds in excess of 100k rows/s.
+Non-trivial types with fairly wide tables have experience speeds in excess of 100k rows/s. Narrower tables may exceed 2-300k rows/s.
 
-But the coolest thing is that it provides just enough help that it also quite pleasant to use.
+But the coolest thing is that it provides just enough help that it also quite pleasant to use 😁 
 
 # Topics
 
