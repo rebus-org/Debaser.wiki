@@ -1,12 +1,12 @@
 Debaser is an "upsert helper" – i.e. it's a thing that can help you upsert data.
 
-It works with Microsoft SQL Server.
+It works with Microsoft SQL Server. 👊 
 
 # What's an "upsert"?
 
 "Upsert" is just a combination of the words "Update" and "Insert". It denotes the scenario where an existing row is updated if it already exists in the database, and otherwise it is inserted.
 
-This can be accomplished with the [`MERGE` SQL statement](https://en.wikipedia.org/wiki/Merge_(SQL)), but it can be tedious to write that statement whenever you need it.
+This can be accomplished with the [`MERGE` SQL statement](https://en.wikipedia.org/wiki/Merge_(SQL)), but it can be tedious to write that statement whenever you need it. 😩 
 
 # Show me the code
 
