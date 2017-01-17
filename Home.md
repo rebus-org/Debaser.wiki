@@ -2,7 +2,7 @@ Welcome to the Debaser wiki!
 
 # What is Debaser?
 
-It's an "upsert helper" that works with Microsoft SQL Server, providing a pretty fast way to upsert many rows of data.
+It's an "upsert helper" that works with Microsoft SQL Server, providing a pretty fast way to upsert many rows of data 😈 
 
 # How fast?
 
