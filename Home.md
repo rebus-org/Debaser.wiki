@@ -4,6 +4,16 @@ Welcome to the Debaser wiki!
 
 It's an "upsert helper" that works with Microsoft SQL Server, providing a pretty fast way to upsert many rows of data.
 
+# How fast?
+
+Many-thousands-of-rows-per-second-fast. 
+
+Fast enough that it can outrun your typical handwritten INSERT/UPDATE scattergun.
+
+Non-trivial types with fairly wide tables have experience speeds in excess of 100k rows/s.
+
+But the coolest thing is that it provides just enough help that it also quite pleasant to use.
+
 # Topics
 
 * [[Introduction]]
