@@ -56,3 +56,38 @@ which will result in this table schema:
 			[Ssn] ASC
 		)
 	)
+
+# Using multiple properties to identify each row
+
+If some cases you want multiple properties in combination to identify each row. While you could accomplish this by concatenating a string or hacking it in other ways, you could also just add the `[DebaserKey]` attribute multiple times, e.g. like this:
+
+    class TenantPerson
+    {
+        public TenantPerson(string tenantId, string ssn, string fullName)
+        {
+            TenantId = tenantId;
+            Ssn = ssn;
+            FullName = fullName;
+        }
+
+        [DebaserKey]
+        public string TenantId { get; }
+
+        [DebaserKey]
+        public string Ssn { get; }
+
+        public string FullName { get; }
+    }
+
+which is a version of the `Person` model shown before, only scoped by a `TenantId` so that tenants can have records for the same SSN without interfering. It will result in this table schema:
+
+	CREATE TABLE [dbo].[TenantPerson] (
+		[TenantId] [nvarchar](256) NOT NULL,
+		[Ssn] [nvarchar](256) NOT NULL,
+		[FullName] [nvarchar](256) NULL,
+		PRIMARY KEY CLUSTERED 
+		(
+			[TenantId] ASC,
+			[Ssn] ASC
+		)
+	)
