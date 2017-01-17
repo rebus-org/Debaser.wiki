@@ -7,7 +7,6 @@ It's an "upsert helper" that works with Microsoft SQL Server, providing a pretty
 # Topics
 
 * [[Introduction]]
-* [[Simple upsert]]
 * [[How to specify PK]]
 * [[Which types are supported?]]
 * [[How to support custom types]]
