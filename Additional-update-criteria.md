@@ -41,3 +41,20 @@ An example could be this:
     }
 
 where the `[S].[Rev] > [T].[Rev]` criteria then demands that the revision of the upserted row must ALWAYS be greater than that of an existing row, otherwise the update is not carried out.
+
+This particular type of revision comparison criteria is probably very common, which is why the `[DebaserRevision(...)]` criteria support this particular scenario simply by passing the name of the property to be used for comparing revisions – IOW the above scenario can be easily implemented like this:
+
+    [DebaserRevision(nameof(Rev))]
+    class SomeRowWithIntegerRevision
+    {
+        public SomeRowWithIntegerRevision(int id, string data, int rev)
+        {
+            Id = id;
+            Data = data;
+            Rev = rev;
+        }
+
+        public int Id { get; }
+        public string Data { get; }
+        public int Rev { get; }
+    }
