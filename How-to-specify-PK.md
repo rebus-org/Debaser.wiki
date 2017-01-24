@@ -28,6 +28,8 @@ will correspond to the following table schema
 		)
 	)
 
+👍 
+
 # Selecting another property as the ID
 
 If you don't want to have a property named `Id` on your class, you can specify another ID by decorating a property with the `[DebaserKey]` attribute, e.g. like so:
@@ -56,6 +58,8 @@ which will result in this table schema:
 			[Ssn] ASC
 		)
 	)
+
+which is probably what you expected. 🔑 
 
 # Using multiple properties to identify each row
 
@@ -92,4 +96,4 @@ which is a version of the `Person` model shown before, only scoped by a `TenantI
 		)
 	)
 
-which does not really come as a surprise at this point 🥇 
+which does not really come as a surprise at this point. 🔑 🔑    🥇 
