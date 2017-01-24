@@ -91,3 +91,5 @@ which is a version of the `Person` model shown before, only scoped by a `TenantI
 			[Ssn] ASC
 		)
 	)
+
+which does not really come as a surprise at this point 🥇 
