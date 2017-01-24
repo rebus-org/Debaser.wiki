@@ -84,4 +84,4 @@ and is utilized by adding `[DebaserMapper(typeof(DateMapper))]` to the property,
         public decimal Rate { get; }
     }
 
-When this is done, we can safely roundtrip `Date` value which will be mapped back and forth to `SqlDbType.DateTime` as needed.
+When this is done, we can safely roundtrip `Date` value which will be mapped back 🤜  and forth 🤛  to `SqlDbType.DateTime` as needed. 🎀 
