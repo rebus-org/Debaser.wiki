@@ -13,4 +13,6 @@ Out-of-the-box you can have properties with the following well-known .NET types:
 * `DateTimeOffset` => `SqlDbType.DateTimeOffset`
 * `Guid` => `SqlDbType.UniqueIdentifier`
 
-If you need anything besides these types, you can create an implementation of `IDebaserMapper` that roundtrips values of your custom type and hook the mapper in to your model by decorating the property with `[DebaserMapper(typeof(YourCustomMapper))]`. You can read more about this mechanism on the [[How to support custom types]] page.
+👌 
+
+If you need anything besides these types, you can create an implementation of `IDebaserMapper` that roundtrips ▶️ ◀️  values of your custom type and hook the mapper in to your model by decorating the property with `[DebaserMapper(typeof(YourCustomMapper))]`. You can read more about this mechanism on the [[How to support custom types]] page.
