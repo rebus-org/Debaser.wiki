@@ -1,4 +1,4 @@
-Let's pretend that you have coded a proper `Date` [value type](https://en.wikipedia.org/wiki/Value_object), which you are using in a model like this:
+Let's pretend that you have coded a proper `Date` [value type](https://en.wikipedia.org/wiki/Value_object), which you are using in a model like this (warning: this particular examples does not work yet 😈 ):
 
     class CurrencyCrossRates
     {
