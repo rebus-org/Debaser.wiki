@@ -10,7 +10,7 @@ This can be accomplished with the [`MERGE` SQL statement](https://en.wikipedia.o
 
 # Show me the code
 
-First, you create a class with properties of simple types – e.g. something like this:
+Debaser can help you upsert data 🎉  First, you create a class with properties of simple types – e.g. something like this:
 
     class SomeDataRow
     {
@@ -50,4 +50,4 @@ This is where the fun happens! 😁 because what happens now is this:
 1. The stored procedure that carries out the upsert operation is called for each row
 1. The target table gets appropriate inserts/updates executed
 
-and this happens very fast – I can upsert more than 200k rows/s on my machine.
+and this happens very fast – I can upsert more than 200k rows/s on my machine. 🏆 🦄 💨 
