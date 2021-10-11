@@ -12,35 +12,43 @@ This can be accomplished with the [`MERGE` SQL statement](https://en.wikipedia.o
 
 Debaser can help you upsert data 🎉  First, you create a class with properties of simple types – e.g. something like this:
 
-    class SomeDataRow
+```csharp
+class SomeDataRow
+{
+    public SomeDataRow(int id, decimal number, string text)
     {
-        public SomeDataRow(int id, decimal number, string text)
-        {
-            Id = id;
-            Number = number;
-            Text = text;
-        }
-
-        public int Id { get; }
-        public decimal Number { get; }
-        public string Text { get; }
+        Id = id;
+        Number = number;
+        Text = text;
     }
+
+    public int Id { get; }
+    public decimal Number { get; }
+    public string Text { get; }
+}
+```
 
 which would correspond to a table of `[Id] INT, [Number] DECIMAL, [Text] NVARCHAR` in the database.
 
 Then you go
 
-    var helper = new UpsertHelper<SomeDataRow>(connectionString);
+```csharp
+var helper = new UpsertHelper<SomeDataRow>(connectionString);
+```
 
 possibly followed by
 
-    helper.CreateSchema();
+```csharp
+helper.CreateSchema();
+```
 
 which will create an appropriate table with the types shown above. In addition to the table, a custom table type will also be created, along with a stored procedure that will be invoked in order to carry out an upsert.
 
 When it is time to use the helper, you call it like this:
 
-    await helper.Upsert(rows);
+```csharp
+await helper.Upsert(rows);
+```
 
 where `rows` is an `IEnumerable<SomeDataRow>`.
 
